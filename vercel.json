@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "package.json", "use": "@vercel/static-build", "config": { "distDir": "dist" } }
+  ],
+  "routes": [
+    { "src": "/assets/(.*)", "dest": "/assets/$1" },
+    { "src": "/favicon.svg", "dest": "/favicon.svg" },
+    { "src": "/robots.txt", "dest": "/robots.txt" },
+    { "src": "/icons.svg", "dest": "/icons.svg" },
+    { "src": "/og-image.png", "dest": "/og-image.png" },
+    { "src": "/demos/(.*)", "dest": "/demos/$1" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
