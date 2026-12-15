@@ -29,9 +29,9 @@ export const PROJECTS = [
     featured: true,
     links: {
       github: 'https://github.com/samimananaandrianarivo1-bo/',
-      demo: '#',
+      demo: '/demos/scom/index.html',
     },
-    linksArePlaceholders: true,
+    linksArePlaceholders: false,
   },
   {
     id: 'aemiss',
