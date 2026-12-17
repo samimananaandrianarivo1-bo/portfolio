@@ -113,14 +113,14 @@ export default function Contact() {
       className="section-spacing relative scroll-mt-24"
     >
       <div className="section-shell">
-        <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.02] p-6 sm:p-9 lg:p-12">
+        <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.02] p-4 sm:p-6 lg:p-9">
           <div
             aria-hidden="true"
-            className="absolute right-0 top-0 h-80 w-80 translate-x-1/3 -translate-y-1/3 rounded-full bg-cyan-500/[0.07] blur-3xl"
+            className="absolute right-0 top-0 h-80 w-80 translate-x-1/3 -translate-y-1/3 rounded-full bg-cyan-500/[0.07] blur-3xl pointer-events-none"
           />
           <div
             aria-hidden="true"
-            className="absolute bottom-0 left-0 h-72 w-72 -translate-x-1/3 translate-y-1/3 rounded-full bg-violet-500/[0.05] blur-3xl"
+            className="absolute bottom-0 left-0 h-72 w-72 -translate-x-1/3 translate-y-1/3 rounded-full bg-violet-500/[0.05] blur-3xl pointer-events-none"
           />
 
           <div className="relative">
@@ -160,7 +160,7 @@ export default function Contact() {
                 <form
                   onSubmit={handleSubmit(onSubmit)}
                   noValidate
-                  className="rounded-2xl border border-white/[0.08] bg-slate-950/40 p-5 sm:p-7"
+                  className="rounded-2xl border border-white/[0.08] bg-slate-950/40 p-4 sm:p-6"
                 >
                   <div className="grid gap-5 sm:grid-cols-2">
                     <div>
